@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Inceptix</title>
+   <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="./about.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Inceptix</div>
+   <div class="hamburger" id="hamburger">&#9776;</div> 
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+     
+       <a href="#services">Services</a>
+      <a href="./portfolio.html">Portfolio</a>
+      <a href="./contact.html">Contact Us</a>
+      
+    </div>
+
+</nav>
+
+<!-- Mobile Navigation Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <span class="close-btn" id="closeBtn">&times;</span>
+  <a href="./index.html">Home</a>
+  <a href="./about.html">About</a>
+  <!-- <a href="#services">Services</a> -->
+  <a href="index.html#services">Services</a>
+  <a href="./portfolio.html">Portfolio</a>
+  <a href="./contact.html">Contact Us</a>
+</div>
+
+
+
+
+
+  <!-- Hero Section -->
+  
+    <section class="hero-section" data-aos="fade-down">
+   <h1>About <span class="highlight">Inceptix</span></h1>
+    <p>We're a technology consulting firm specializing in AI governance, tool vetting, and ethical AI deployment strategies.</p>
+  </section>
+
+<!-- Mission and Vision -->
+<section class="mission-vision">
+  <div class="box" data-aos="fade-right"> <!-- ✅ Animation added here -->
+    <h3>🎯 Our Mission</h3>
+    <p>
+      To empower businesses with cutting-edge digital solutions that drive growth, enhance user experiences,
+      and create lasting value through innovative technology and creative excellence.
+    </p>
+  </div>
+
+  <div class="box" data-aos="fade-left"> <!-- ✅ Animation added here -->
+    <h3>🔭 Our Vision</h3>
+    <p>
+      To be the leading digital transformation partner, recognized for our expertise in AI integration,
+      sustainable web solutions, and ethical technology practices that shape the future of business.
+    </p>
+  </div>
+</section>
+
+<!-- our journey -->
+
+<section class="journey-section" data-aos="fade-up">
+  <h2>🕒 Our Journey</h2>
+  <p class="timeline-description">Key milestones in our growth story</p>
+
+  <div class="timeline-vertical">
+    <div class="timeline-item" data-aos="fade-up">
+      <div class="year-circle">2020</div>
+      <div class="event-content">Founded Inceptix Solutions</div>
+    </div>
+    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+      <div class="year-circle">2021</div>
+      <div class="event-content">Expanded to web design services</div>
+    </div>
+    <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+      <div class="year-circle">2022</div>
+      <div class="event-content">Added photography division</div>
+    </div>
+    <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+      <div class="year-circle">2023</div>
+      <div class="event-content">100+ successful projects completed</div>
+    </div>
+    <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+      <div class="year-circle">2024</div>
+      <div class="event-content">AI integration and automation services</div>
+    </div>
+  </div>
+</section>
+
+
+ 
+  <!-- Team Section -->
+  <section class="team-section">
+    <section class="team-section" data-aos="fade-up">
+
+    <h2>👥 Meet Our Team</h2>
+    <p>The experts behind our success</p>
+    <div class="team-container">
+      <div class="member">
+        <div class="avatar">👤</div>
+        <h4>KNV.Naidu</h4>
+        <p class="role">Founder</p>
+        <p>Digital Strategy & Business Development</p>
+      </div>
+      <div class="member">
+        <div class="avatar">👤</div>
+        <h4>Sunitha</h4>
+        <p class="role">Web Developer</p>
+        <p>Website Design </p>
+      </div>
+      <div class="member">
+        <div class="avatar">👤</div>
+        <h4>Satya Poojitha</h4>
+        <p class="role">Digital Marketing Specialist</p>
+        <p>Marketing Strategy & Online Promotion</p>
+      </div>
+      <div class="member">
+        <div class="avatar">👤</div>
+        <h4>Sonu</h4>
+        <p class="role">Photography Director</p>
+        <p>Photography & Product Photography</p>
+      </div>
+    </div>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+  });
+</script>
+
+
+
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const hamburger = document.getElementById("hamburger");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const closeBtn = document.getElementById("closeBtn");
+
+  hamburger.addEventListener("click", () => {
+    mobileMenu.style.display = "block";
+  });
+
+  closeBtn.addEventListener("click", () => {
+    mobileMenu.style.display = "none";
+  });
+});
+
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const hamburger = document.getElementById("hamburger");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const closeBtn = document.getElementById("closeBtn");
+
+  // Open menu
+  hamburger.addEventListener("click", () => {
+    mobileMenu.style.display = "flex";
+  });
+
+  // Close menu
+  closeBtn.addEventListener("click", () => {
+    mobileMenu.style.display = "none";
+  });
+});
+</script>
+</body>
+</html>

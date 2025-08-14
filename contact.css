@@ -1,0 +1,408 @@
+/* Global Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f5;
+ overflow-x: hidden;
+  line-height: 1.6;
+}
+
+.navbar {
+  background-color: #08192f;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #42a5f5;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  border-bottom: 2px solid #42a5f5;
+}
+
+
+/* Contact Section */
+.contact {
+  padding: 50px 20px;
+}
+
+.contact-header {
+  background-color: #0b1f3a;
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+  border-radius: 8px;
+  
+}
+
+.contact-header h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact-header h2 span {
+  color: #4b90f7;
+}
+
+.contact-header p {
+  font-size: 18px;
+  color: #cfd8dc;
+}
+
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+.contact-form,
+.contact-info {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  flex: 1 1 400px;
+}
+
+.contact-form h3,
+.contact-info h3 {
+  margin-bottom: 20px;
+  color: #0b1f3a;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.contact-form textarea {
+  min-height: 100px;
+  margin-bottom: 15px;
+  resize: vertical;
+}
+
+.contact-form button {
+  background-color: #2979ff;
+  color: white;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #1565c0;
+}
+
+.contact-info p {
+  margin-bottom: 12px;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Why Choose Inceptix */
+.why-inceptix {
+  background-color: #2962ff;
+  color: white;
+  margin-top: 40px;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.why-inceptix h3 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.why-inceptix ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.why-inceptix li {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .contact-grid {
+    flex-direction: column;
+  }
+
+  .navbar .container {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+  }
+}
+
+
+.contact-section {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.contact-form-box,
+.contact-details {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  padding: 30px;
+  flex: 1 1 450px;
+}
+
+.contact-form-box h3 {
+  margin-bottom: 10px;
+  color: #003c5c;
+}
+
+.contact-form-box p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.contact-form-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form-box input,
+.contact-form-box select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.contact-form-box button {
+  background-color: #006064;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form-box button:hover {
+  background-color: #004d4d;
+}
+
+/* Right-side info section */
+.contact-details .info-box {
+  margin-bottom: 20px;
+  border-left: 4px solid #006064;
+  padding-left: 15px;
+}
+
+.contact-details .info-box h4 {
+  margin-bottom: 5px;
+  color: #006064;
+}
+
+.contact-details .info-box p {
+  color: #444;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+}
+
+
+
+
+/* Optional AOS animations */
+.contact-form, .contact-info {
+  animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.contact-form {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact-form h3 {
+  margin-bottom: 10px;
+  color: #0b1d3d;
+  font-size: 1.5rem;
+}
+
+.contact-form p {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.contact-form input,
+.contact-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form select:focus {
+  border-color: #2d9cdb;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #045c59;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #033f3d;
+}
+
+
+/* ==== Mobile Navigation ==== */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: white;
+}
+
+.mobile-menu {
+  display: none; /* stays hidden until clicked */
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 220px;
+  height: 100%;
+  background: #0d1b2a;
+  padding-top: 60px;
+  z-index: 2000;
+}
+
+.mobile-menu a {
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.mobile-menu a:hover {
+  background: #003366;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+  }
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
